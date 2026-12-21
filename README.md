@@ -91,3 +91,11 @@ These recorded laboratory tests and automated checks do not guarantee real-world
 This repository contains engineering documentation, architecture diagrams, website screenshots and selected test evidence.
 
 The application source code, credentials, private business data and sensitive operational configurations are not included.
+
+## Authorship & Copyright
+
+Engineering case study by **Abamtech**.
+
+© 2026 Abamtech. All rights reserved.
+
+Third-party trademarks, brands and materials remain the property of their respective owners.
