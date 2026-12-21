@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 405" width="640" height="405">
+  <rect width="640" height="405" rx="12" fill="#f5f6f8"/>
+  <text x="24" y="29" font-size="18" font-weight="bold" fill="#151c29">Responsive Service Carousel</text>
+  <text x="24" y="76" font-size="16" font-weight="bold" fill="#151c29">Desktop</text>
+  <text x="24" y="95" font-size="12" fill="#687180">&gt; 980 px</text>
+  <text x="24" y="116" font-size="12" font-weight="bold" fill="#b92e28">4 visible cards</text>
+  <rect x="210" y="48" width="400" height="103" rx="9" fill="#fff" stroke="#bfc6d0"/>
+  <rect x="215" y="53" width="390" height="14" rx="4" fill="#171c26"/>
+  <circle cx="223" cy="60" r="2" fill="#d44238"/>
+  <rect x="220" y="73" width="90" height="61" rx="5" stroke="#d4d8df" fill="#fff"/>
+  <rect x="225" y="78" width="80" height="27" rx="3" fill="#dce1e7"/>
+  <path d="M229 99 l10 -9 l8 5 l8 -10 l10 14" fill="none" stroke="#9aa5b4" stroke-width="2"/>
+  <rect x="225" y="111" width="70" height="4" rx="2" fill="#424c5d"/>
+  <rect x="225" y="121" width="80" height="8" rx="3" fill="#bd302a"/>
+  <rect x="315" y="73" width="90" height="61" rx="5" stroke="#d4d8df" fill="#fff"/>
+  <rect x="320" y="78" width="80" height="27" rx="3" fill="#dce1e7"/>
+  <path d="M324 99 l10 -9 l8 5 l8 -10 l10 14" fill="none" stroke="#9aa5b4" stroke-width="2"/>
+  <rect x="320" y="111" width="70" height="4" rx="2" fill="#424c5d"/>
+  <rect x="320" y="121" width="80" height="8" rx="3" fill="#bd302a"/>
+  <rect x="410" y="73" width="90" height="61" rx="5" stroke="#d4d8df" fill="#fff"/>
+  <rect x="415" y="78" width="80" height="27" rx="3" fill="#dce1e7"/>
+  <path d="M419 99 l10 -9 l8 5 l8 -10 l10 14" fill="none" stroke="#9aa5b4" stroke-width="2"/>
+  <rect x="415" y="111" width="70" height="4" rx="2" fill="#424c5d"/>
+  <rect x="415" y="121" width="80" height="8" rx="3" fill="#bd302a"/>
+  <rect x="505" y="73" width="90" height="61" rx="5" stroke="#d4d8df" fill="#fff"/>
+  <rect x="510" y="78" width="80" height="27" rx="3" fill="#dce1e7"/>
+  <path d="M514 99 l10 -9 l8 5 l8 -10 l10 14" fill="none" stroke="#9aa5b4" stroke-width="2"/>
+  <rect x="510" y="111" width="70" height="4" rx="2" fill="#424c5d"/>
+  <rect x="510" y="121" width="80" height="8" rx="3" fill="#bd302a"/>
+  <circle cx="394" cy="142" r="2.5" fill="#bd302a"/>
+  <circle cx="402" cy="142" r="2.5" fill="#c5cbd4"/>
+  <circle cx="410" cy="142" r="2.5" fill="#c5cbd4"/>
+  <circle cx="418" cy="142" r="2.5" fill="#c5cbd4"/>
+  <circle cx="426" cy="142" r="2.5" fill="#c5cbd4"/>
+  <text x="24" y="193" font-size="16" font-weight="bold" fill="#151c29">Tablet</text>
+  <text x="24" y="212" font-size="12" fill="#687180">641–980 px</text>
+  <text x="24" y="233" font-size="12" font-weight="bold" fill="#b92e28">2 visible cards</text>
+  <rect x="210" y="165" width="240" height="103" rx="9" fill="#fff" stroke="#bfc6d0"/>
+  <rect x="215" y="170" width="230" height="14" rx="4" fill="#171c26"/>
+  <circle cx="223" cy="177" r="2" fill="#d44238"/>
+  <rect x="220" y="190" width="105" height="61" rx="5" stroke="#d4d8df" fill="#fff"/>
+  <rect x="225" y="195" width="95" height="27" rx="3" fill="#dce1e7"/>
+  <path d="M229 216 l10 -9 l8 5 l8 -10 l10 14" fill="none" stroke="#9aa5b4" stroke-width="2"/>
+  <rect x="225" y="228" width="85" height="4" rx="2" fill="#424c5d"/>
+  <rect x="225" y="238" width="95" height="8" rx="3" fill="#bd302a"/>
+  <rect x="330" y="190" width="105" height="61" rx="5" stroke="#d4d8df" fill="#fff"/>
+  <rect x="335" y="195" width="95" height="27" rx="3" fill="#dce1e7"/>
+  <path d="M339 216 l10 -9 l8 5 l8 -10 l10 14" fill="none" stroke="#9aa5b4" stroke-width="2"/>
+  <rect x="335" y="228" width="85" height="4" rx="2" fill="#424c5d"/>
+  <rect x="335" y="238" width="95" height="8" rx="3" fill="#bd302a"/>
+  <circle cx="314" cy="259" r="2.5" fill="#bd302a"/>
+  <circle cx="322" cy="259" r="2.5" fill="#c5cbd4"/>
+  <circle cx="330" cy="259" r="2.5" fill="#c5cbd4"/>
+  <circle cx="338" cy="259" r="2.5" fill="#c5cbd4"/>
+  <circle cx="346" cy="259" r="2.5" fill="#c5cbd4"/>
+  <text x="24" y="310" font-size="16" font-weight="bold" fill="#151c29">Mobile</text>
+  <text x="24" y="329" font-size="12" fill="#687180">≤ 640 px</text>
+  <text x="24" y="350" font-size="12" font-weight="bold" fill="#b92e28">1 visible card</text>
+  <rect x="210" y="282" width="130" height="103" rx="9" fill="#fff" stroke="#bfc6d0"/>
+  <rect x="215" y="287" width="120" height="14" rx="4" fill="#171c26"/>
+  <circle cx="223" cy="294" r="2" fill="#d44238"/>
+  <rect x="220" y="307" width="105" height="61" rx="5" stroke="#d4d8df" fill="#fff"/>
+  <rect x="225" y="312" width="95" height="27" rx="3" fill="#dce1e7"/>
+  <path d="M229 333 l10 -9 l8 5 l8 -10 l10 14" fill="none" stroke="#9aa5b4" stroke-width="2"/>
+  <rect x="225" y="345" width="85" height="4" rx="2" fill="#424c5d"/>
+  <rect x="225" y="355" width="95" height="8" rx="3" fill="#bd302a"/>
+  <circle cx="259" cy="376" r="2.5" fill="#bd302a"/>
+  <circle cx="267" cy="376" r="2.5" fill="#c5cbd4"/>
+  <circle cx="275" cy="376" r="2.5" fill="#c5cbd4"/>
+  <circle cx="283" cy="376" r="2.5" fill="#c5cbd4"/>
+  <circle cx="291" cy="376" r="2.5" fill="#c5cbd4"/>
+</svg>

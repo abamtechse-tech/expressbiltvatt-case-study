@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340">
+  <defs>
+    <marker id="secarr2" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" viewBox="0 0 7 7"><path d="M0 0 L7 3.5 L0 7 Z" fill="#84909e"/></marker>
+  </defs>
+  <rect width="680" height="340" rx="12" fill="#f5f6f8"/>
+  <text x="340" y="29" text-anchor="middle" font-size="19" font-weight="bold" fill="#151c29">Security Architecture</text>
+  <rect x="60" y="48" width="560" height="56" rx="7" fill="#fff" stroke="#bcc4ce"/>
+  <text x="340" y="71" text-anchor="middle" font-size="14" font-weight="bold" fill="#151c29">Content Protection</text>
+  <text x="340" y="89" text-anchor="middle" font-size="12" fill="#687180">Secure content · Validated destinations</text>
+  <path d="M340 104 V119" stroke="#84909e" stroke-width="1.7" fill="none" marker-end="url(#secarr2)"/>
+  <rect x="60" y="119" width="560" height="56" rx="7" fill="#fff" stroke="#bcc4ce"/>
+  <text x="340" y="142" text-anchor="middle" font-size="14" font-weight="bold" fill="#151c29">Build &amp; Release Security</text>
+  <text x="340" y="160" text-anchor="middle" font-size="12" fill="#687180">Integrity verification · Controlled releases</text>
+  <path d="M340 175 V190" stroke="#84909e" stroke-width="1.7" fill="none" marker-end="url(#secarr2)"/>
+  <rect x="60" y="190" width="560" height="56" rx="7" fill="#bd302a" stroke="#bd302a"/>
+  <text x="340" y="213" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">Cloudflare Pages</text>
+  <text x="340" y="231" text-anchor="middle" font-size="12" fill="#f0e2e0">HTTPS · Security policies</text>
+  <path d="M340 246 V261" stroke="#84909e" stroke-width="1.7" fill="none" marker-end="url(#secarr2)"/>
+  <rect x="60" y="261" width="560" height="56" rx="7" fill="#171c26" stroke="#171c26"/>
+  <text x="340" y="284" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">Browser Security</text>
+  <text x="340" y="302" text-anchor="middle" font-size="12" fill="#f0e2e0">Restricted resource loading · Protected navigation</text>
+
+</svg>

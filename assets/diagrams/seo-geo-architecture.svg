@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" width="680" height="390">
+  <defs>
+    <marker id="seoa" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" viewBox="0 0 7 7"><path d="M0 0 L7 3.5 L0 7 Z" fill="#84909e"/></marker>
+  </defs>
+  <rect width="680" height="390" rx="12" fill="#f5f6f8"/>
+  <text x="340" y="29" text-anchor="middle" font-size="19" font-weight="bold" fill="#151c29">SEO &amp; GEO Architecture</text>
+  <rect x="140" y="49" width="400" height="53" rx="7" fill="#171c26"/>
+  <text x="340" y="70" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">Shared Content Sources</text>
+  <text x="340" y="87" text-anchor="middle" font-size="11" fill="#c1c9d4">Business information · Services · FAQs</text>
+  <path d="M340 102 V126" stroke="#84909e" stroke-width="1.7" marker-end="url(#seoa)" fill="none"/>
+  <rect x="90" y="126" width="500" height="65" rx="7" fill="#bd302a"/>
+  <text x="340" y="148" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">18 Canonical Public Pages</text>
+  <text x="340" y="165" text-anchor="middle" font-size="12" fill="#fff">15 services · Homepage · Pricing · Contact</text>
+  <text x="340" y="181" text-anchor="middle" font-size="11" fill="#ffe5e1">Metadata · Structured data · Internal links</text>
+  <g stroke="#84909e" stroke-width="1.7" fill="none" marker-end="url(#seoa)">
+    <path d="M250 191 V214 H170 V235"/>
+    <path d="M430 191 V214 H510 V235"/>
+    <path d="M170 300 V326"/>
+    <path d="M510 300 V326"/>
+  </g>
+  <rect x="25" y="235" width="290" height="65" rx="7" fill="#fff" stroke="#bcc4ce"/>
+  <text x="170" y="255" text-anchor="middle" font-size="14" font-weight="bold" fill="#151c29">SEO</text>
+  <text x="170" y="273" text-anchor="middle" font-size="12" fill="#687180">Sitemap · Canonical URLs</text>
+  <text x="170" y="289" text-anchor="middle" font-size="12" fill="#687180">URL preservation · 301 redirects</text>
+  <rect x="365" y="235" width="290" height="65" rx="7" fill="#fff" stroke="#bcc4ce"/>
+  <text x="510" y="255" text-anchor="middle" font-size="14" font-weight="bold" fill="#151c29">GEO</text>
+  <text x="510" y="273" text-anchor="middle" font-size="12" fill="#687180">llms.txt · robots.txt</text>
+  <text x="510" y="289" text-anchor="middle" font-size="12" fill="#687180">Content-Signal · Semantic content</text>
+  <rect x="25" y="326" width="290" height="43" rx="7" fill="#171c26"/>
+  <text x="170" y="352" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">Search Engine Discovery</text>
+  <rect x="365" y="326" width="290" height="43" rx="7" fill="#171c26"/>
+  <text x="510" y="352" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">AI Content Discovery</text>
+</svg>

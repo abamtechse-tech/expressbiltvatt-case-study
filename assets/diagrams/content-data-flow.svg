@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" width="700" height="450">
+<defs><marker id="contentarrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" viewBox="0 0 7 7"><path d="M0 0 L7 3.5 L0 7 Z" fill="#84909e"/></marker></defs>
+<rect width="700" height="450" rx="12" fill="#f5f6f8"/>
+<text x="350" y="30" text-anchor="middle" font-size="19" font-weight="bold" fill="#151c29">Content &amp; Data Flow</text>
+<text x="166" y="57" text-anchor="middle" font-size="12" font-weight="bold" fill="#687180">SOURCE FILES</text>
+<text x="536" y="57" text-anchor="middle" font-size="12" font-weight="bold" fill="#687180">GENERATED OUTPUT</text>
+<rect x="20" y="71" width="292" height="48" rx="6" fill="#fff" stroke="#c3cad4"/>
+<text x="166" y="90" font-size="12" text-anchor="middle" font-family="monospace" font-weight="bold" fill="#151c29">index.html</text>
+<text x="166" y="107" font-size="11" text-anchor="middle" fill="#687180">Homepage template</text>
+<path d="M312 95 H390" stroke="#84909e" stroke-width="1.6" marker-end="url(#contentarrow)" fill="none"/>
+<rect x="390" y="71" width="290" height="48" rx="6" fill="#fff" stroke="#c3cad4"/>
+<rect x="390" y="76" width="4" height="38" rx="2" fill="#bd302a"/>
+<text x="535" y="90" font-size="14" font-weight="bold" text-anchor="middle" fill="#151c29">Homepage</text>
+<text x="535" y="107" font-size="11" text-anchor="middle" fill="#687180">Layout &amp; navigation</text>
+<rect x="20" y="131" width="292" height="48" rx="6" fill="#fff" stroke="#c3cad4"/>
+<text x="166" y="150" font-size="12" text-anchor="middle" font-family="monospace" font-weight="bold" fill="#151c29">pricing-section.html</text>
+<text x="166" y="167" font-size="11" text-anchor="middle" fill="#687180">Prices &amp; booking destinations</text>
+<path d="M312 155 H390" stroke="#84909e" stroke-width="1.6" marker-end="url(#contentarrow)" fill="none"/>
+<rect x="390" y="131" width="290" height="48" rx="6" fill="#fff" stroke="#c3cad4"/>
+<rect x="390" y="136" width="4" height="38" rx="2" fill="#bd302a"/>
+<text x="535" y="150" font-size="14" font-weight="bold" text-anchor="middle" fill="#151c29">Pricing &amp; Booking</text>
+<text x="535" y="167" font-size="11" text-anchor="middle" fill="#687180">Packages &amp; vehicle options</text>
+<rect x="20" y="191" width="292" height="48" rx="6" fill="#fff" stroke="#c3cad4"/>
+<text x="166" y="210" font-size="12" text-anchor="middle" font-family="monospace" font-weight="bold" fill="#151c29">service-navigation.json</text>
+<text x="166" y="227" font-size="11" text-anchor="middle" fill="#687180">Service mapping</text>
+<path d="M312 215 H390" stroke="#84909e" stroke-width="1.6" marker-end="url(#contentarrow)" fill="none"/>
+<rect x="390" y="191" width="290" height="48" rx="6" fill="#fff" stroke="#c3cad4"/>
+<rect x="390" y="196" width="4" height="38" rx="2" fill="#bd302a"/>
+<text x="535" y="210" font-size="14" font-weight="bold" text-anchor="middle" fill="#151c29">Service Routing</text>
+<text x="535" y="227" font-size="11" text-anchor="middle" fill="#687180">Matching pricing packages</text>
+<rect x="20" y="251" width="292" height="48" rx="6" fill="#fff" stroke="#c3cad4"/>
+<text x="166" y="270" font-size="12" text-anchor="middle" font-family="monospace" font-weight="bold" fill="#151c29">service-faqs.json</text>
+<text x="166" y="287" font-size="11" text-anchor="middle" fill="#687180">+ Service content</text>
+<path d="M312 275 H390" stroke="#84909e" stroke-width="1.6" marker-end="url(#contentarrow)" fill="none"/>
+<rect x="390" y="251" width="290" height="48" rx="6" fill="#fff" stroke="#c3cad4"/>
+<rect x="390" y="256" width="4" height="38" rx="2" fill="#bd302a"/>
+<text x="535" y="270" font-size="14" font-weight="bold" text-anchor="middle" fill="#151c29">15 Service Pages</text>
+<text x="535" y="287" font-size="11" text-anchor="middle" fill="#687180">Dedicated service information</text>
+<rect x="20" y="311" width="292" height="48" rx="6" fill="#fff" stroke="#c3cad4"/>
+<text x="166" y="330" font-size="12" text-anchor="middle" font-family="monospace" font-weight="bold" fill="#151c29">google-reviews-snapshot.json</text>
+<text x="166" y="347" font-size="11" text-anchor="middle" fill="#687180">Review records</text>
+<path d="M312 335 H390" stroke="#84909e" stroke-width="1.6" marker-end="url(#contentarrow)" fill="none"/>
+<rect x="390" y="311" width="290" height="48" rx="6" fill="#fff" stroke="#c3cad4"/>
+<rect x="390" y="316" width="4" height="38" rx="2" fill="#bd302a"/>
+<text x="535" y="330" font-size="14" font-weight="bold" text-anchor="middle" fill="#151c29">Customer Reviews</text>
+<text x="535" y="347" font-size="11" text-anchor="middle" fill="#687180">Generated homepage section</text>
+<rect x="20" y="381" width="660" height="49" rx="7" fill="#171c26"/>
+<text x="350" y="400" text-anchor="middle" font-size="11" font-weight="bold" fill="#bcc5d0">ADDITIONAL GENERATED OUTPUTS</text>
+<text x="350" y="418" text-anchor="middle" font-size="13" fill="#fff">sitemap.xml   ·   llms.txt   ·   LocalBusiness JSON-LD</text>
+</svg>

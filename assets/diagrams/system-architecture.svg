@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 390" width="700" height="390">
+<defs><marker id="archarrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" viewBox="0 0 7 7"><path d="M0 0 L7 3.5 L0 7 Z" fill="#84909e"/></marker></defs>
+<rect width="700" height="390" rx="12" fill="#f5f6f8"/>
+<text x="350" y="30" text-anchor="middle" font-size="19" font-weight="bold" fill="#151c29">System Architecture</text>
+<rect x="20" y="49" width="205" height="117" rx="9" stroke="#bcc4ce" fill="#e9ecf0"/>
+<text x="122" y="69" text-anchor="middle" font-size="11" font-weight="bold" fill="#626d7c">BUILD &amp; RELEASE</text>
+<rect x="30" y="82" width="185" height="70" rx="6" fill="#171c26"/>
+<text x="122" y="103" font-size="13" text-anchor="middle" font-weight="bold" fill="#fff">Reviewed Source</text>
+<text x="122" y="120" font-size="12" text-anchor="middle" fill="#e1e4e9">Build &amp; Validation</text>
+<text x="122" y="137" font-size="11" text-anchor="middle" fill="#c1c9d4">Approved static package</text>
+<rect x="253" y="49" width="427" height="117" rx="9" stroke="#d6b3ae" fill="#f5e9e7"/>
+<text x="466" y="69" text-anchor="middle" font-size="11" font-weight="bold" fill="#a63b32">CLOUDFLARE</text>
+<rect x="266" y="82" width="180" height="70" rx="6" fill="#bd302a"/>
+<text x="356" y="113" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">Cloudflare Pages</text>
+<text x="356" y="131" text-anchor="middle" font-size="11" fill="#ffefed">Production hosting</text>
+<rect x="484" y="82" width="183" height="70" rx="6" fill="#fff" stroke="#d2bbb7"/>
+<text x="575" y="113" text-anchor="middle" font-size="15" font-weight="bold" fill="#151c29">Cloudflare CDN</text>
+<text x="575" y="131" text-anchor="middle" font-size="11" fill="#687180">Caching &amp; edge delivery</text>
+<g fill="none" stroke="#84909e" stroke-width="1.7" marker-end="url(#archarrow)">
+<path d="M215 117 H266"/>
+<path d="M446 117 H484"/>
+<path d="M575 152 V188 H350 V208"/>
+</g>
+<text x="466" y="183" font-size="11" fill="#687180" text-anchor="middle">Static delivery</text>
+<rect x="230" y="208" width="240" height="57" rx="8" fill="#171c26"/>
+<text x="350" y="231" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">Visitor's Browser</text>
+<text x="350" y="250" text-anchor="middle" font-size="12" fill="#c1c9d4">HTML · CSS · JavaScript</text>
+<path d="M350 265 V293 H102 M350 293 H598" fill="none" stroke="#84909e" stroke-width="1.7"/>
+<path d="M102 293 V315" stroke="#84909e" stroke-width="1.7" marker-end="url(#archarrow)" fill="none"/>
+<rect x="24" y="315" width="156" height="54" rx="6" fill="#fff" stroke="#bcc4ce"/>
+<text x="102" y="338" text-anchor="middle" font-size="13" font-weight="bold" fill="#151c29">TimeCenter</text>
+<text x="102" y="354" text-anchor="middle" font-size="11" fill="#687180">External booking</text>
+<path d="M267 293 V315" stroke="#84909e" stroke-width="1.7" marker-end="url(#archarrow)" fill="none"/>
+<rect x="189" y="315" width="156" height="54" rx="6" fill="#fff" stroke="#bcc4ce"/>
+<text x="267" y="338" text-anchor="middle" font-size="13" font-weight="bold" fill="#151c29">Google Maps</text>
+<text x="267" y="354" text-anchor="middle" font-size="11" fill="#687180">Location &amp; reviews</text>
+<path d="M432 293 V315" stroke="#84909e" stroke-width="1.7" marker-end="url(#archarrow)" fill="none"/>
+<rect x="354" y="315" width="156" height="54" rx="6" fill="#fff" stroke="#bcc4ce"/>
+<text x="432" y="338" text-anchor="middle" font-size="13" font-weight="bold" fill="#151c29">Instagram</text>
+<text x="432" y="354" text-anchor="middle" font-size="11" fill="#687180">Work gallery links</text>
+<path d="M597 293 V315" stroke="#84909e" stroke-width="1.7" marker-end="url(#archarrow)" fill="none"/>
+<rect x="519" y="315" width="156" height="54" rx="6" fill="#fff" stroke="#bcc4ce"/>
+<text x="597" y="338" text-anchor="middle" font-size="13" font-weight="bold" fill="#151c29">Web Analytics</text>
+<text x="597" y="354" text-anchor="middle" font-size="11" fill="#687180">Traffic measurement</text>
+</svg>

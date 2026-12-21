@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 555" width="600" height="555">
+  <defs>
+    <marker id="bookingflow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" viewBox="0 0 7 7"><path d="M0 0 L7 3.5 L0 7 Z" fill="#838d9c"/></marker>
+  </defs>
+  <rect width="600" height="555" rx="12" fill="#f5f6f8"/>
+  <text x="300" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#151c29">Service-to-Booking Flow</text>
+  <rect x="192" y="48" width="216" height="45" rx="7" fill="#171c26"/>
+  <text x="300" y="75" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">Service Card</text>
+  <g stroke="#838d9c" stroke-width="1.6" fill="none" marker-end="url(#bookingflow)">
+    <path d="M245 93 V110 H145 V135"/>
+    <path d="M355 93 V110 H455 V135"/>
+    <path d="M250 159 H350"/>
+    <path d="M455 183 V202 H300 V220"/>
+    <path d="M300 294 V321"/>
+    <path d="M300 365 V382"/>
+    <path d="M200 425 H140 V484"/>
+    <path d="M400 425 H460 V484"/>
+  </g>
+  <text x="172" y="122" font-size="11" fill="#687180" text-anchor="middle">Read more</text>
+  <text x="447" y="122" font-size="11" fill="#687180" text-anchor="middle">Direct link</text>
+  <rect x="40" y="135" width="210" height="48" rx="7" fill="#fff" stroke="#bac1cc"/>
+  <text x="145" y="164" text-anchor="middle" font-size="14" font-weight="bold" fill="#151c29">Service Details Page</text>
+  <rect x="350" y="135" width="210" height="48" rx="7" fill="#bd302a"/>
+  <text x="455" y="164" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">Prices &amp; Booking</text>
+  <rect x="110" y="220" width="380" height="74" rx="7" fill="#fff" stroke="#bac1cc"/>
+  <text x="300" y="242" text-anchor="middle" font-size="14" font-weight="bold" fill="#151c29">Mapped Pricing Route</text>
+  <text x="300" y="261" text-anchor="middle" font-size="12" font-family="monospace" fill="#b92e28">/priser?service=...</text>
+  <text x="300" y="280" text-anchor="middle" font-size="12" fill="#687180">Category · Package · Service mode</text>
+  <rect x="170" y="321" width="260" height="44" rx="7" fill="#fff" stroke="#bac1cc"/>
+  <text x="300" y="339" text-anchor="middle" font-size="13" font-weight="bold" fill="#151c29">Vehicle Selection</text>
+  <text x="300" y="354" text-anchor="middle" font-size="11" fill="#687180">When required</text>
+  <path d="M300 382 L400 425 L300 468 L200 425 Z" fill="#fff" stroke="#838d9c" stroke-width="1.5"/>
+  <text x="300" y="420" text-anchor="middle" font-size="12" font-weight="bold" fill="#151c29">Verified</text>
+  <text x="300" y="436" text-anchor="middle" font-size="12" font-weight="bold" fill="#151c29">booking route?</text>
+  <text x="158" y="415" font-size="12" font-weight="bold" fill="#687180">Yes</text>
+  <text x="425" y="415" font-size="12" font-weight="bold" fill="#687180">No</text>
+  <rect x="40" y="484" width="200" height="46" rx="7" fill="#171c26"/>
+  <text x="140" y="504" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">TimeCenter</text>
+  <text x="140" y="519" text-anchor="middle" font-size="11" fill="#d7dbe2">External booking</text>
+  <rect x="360" y="484" width="200" height="46" rx="7" fill="#fff" stroke="#bac1cc"/>
+  <text x="460" y="504" text-anchor="middle" font-size="14" font-weight="bold" fill="#151c29">Contact</text>
+  <text x="460" y="519" text-anchor="middle" font-size="11" fill="#687180">Contact fallback</text>
+</svg>
